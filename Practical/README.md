@@ -784,8 +784,7 @@ The first count and the preview use different settings by design. The count meas
 
 ## Video walkthrough
 
-<!-- Replace the next line with the video link after recording. -->
-The recording is pending. The [summary report](reports/summary_report.md) covers the main findings.
+https://drive.google.com/file/d/1hNIhwLxSG6V61tz5Q3u_90_nedbrPKdA/view?usp=sharing
 
 ---
 
