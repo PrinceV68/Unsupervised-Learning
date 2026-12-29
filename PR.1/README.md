@@ -400,9 +400,10 @@ This practical compares three clustering methods on 200 mall customers. K-Means 
 
 ## Video
 
-**Project explanation:** Recording link pending.
+**Project explanation:** 
 
-[Hinglish explanation script](video/Video-Script-Hinglish.txt)
+https://drive.google.com/file/d/1I3ENe_1WZryRGsd8rm8AJ_TxTIXFZUgw/view?usp=sharing
+
 
 ---
 
